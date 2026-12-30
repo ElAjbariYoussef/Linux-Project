@@ -1,0 +1,6 @@
+#compdef creer_comptes.sh
+_arguments \
+  '-n[simulation]' \
+  '-s[shell de connexion]:shell:(bash zsh fish)' \
+  '-h[aide]' \
+  '1:fichier CSV:_files -g "*.csv"'
